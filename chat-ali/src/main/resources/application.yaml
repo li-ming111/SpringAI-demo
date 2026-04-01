@@ -1,0 +1,9 @@
+spring:
+  ai:
+    dashscope:
+      # 阿里云 通义千问 API Key
+      api-key: ${DASHSCOPE_API_KEY}
+    chat:
+      options:
+        # 模型名称
+        model: qwen3-30b-a3b
